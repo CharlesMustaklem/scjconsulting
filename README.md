@@ -67,7 +67,7 @@ replace across all of them**:
 
 | What | Where to look |
 |---|---|
-| Phone number | `317-753-4430` and `tel:+13177534430` |
+| Phone number | `317-555-4430` and `tel:+13175554430` |
 | Email address | `issa.mustaklem@me.com` (also in `assets/js/main.js`) |
 | Navigation links | the `<header class="site-header">` block |
 | Footer | the `<footer class="site-footer">` block |
@@ -141,7 +141,10 @@ confirmation:
    PowerPoint said "SCJ Consultant."
 3. **Domain.** Built for **scjconsulting.io**. The PowerPoint's last slide said
    `www.scjconsulting.com`.
-4. **Former employers.** Advanced Test Concepts (ATC) and Pfeiffer Vacuum are named on
+4. **Phone number is a placeholder.** The site shows `317-555-4430`. The `555`
+   exchange is reserved and does not connect — it is deliberately not a working
+   number while the site is in preview. Restore the real one before launch.
+5. **Former employers.** Advanced Test Concepts (ATC) and Pfeiffer Vacuum are named on
    the About and Experience pages. This is normal in a professional biography, but the
    wording should be one Issa is comfortable standing behind.
 

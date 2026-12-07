@@ -198,7 +198,7 @@
         setStatus('ok', 'Thank you — your inquiry has been received. We will respond shortly.');
       })
       .catch(function () {
-        setStatus('err', 'Sorry, the message could not be sent. Please email issa.mustaklem@me.com or call 317-753-4430.');
+        setStatus('err', 'Sorry, the message could not be sent. Please email issa.mustaklem@me.com or call 317-555-4430.');
       })
       .then(function () {
         if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = originalLabel; }
