@@ -1062,7 +1062,12 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
   text-transform: uppercase;
   color: var(--ink-mute);
 }
-.contact-list .v { font-size: 1.05rem; font-weight: 500; color: var(--navy); }
+.contact-list .v {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--navy);
+  overflow-wrap: anywhere;
+}
 .contact-list .v a { text-decoration: none; border-bottom: 1px solid rgba(215, 169, 91, .55); }
 .panel--navy .contact-list .k { color: var(--on-navy-mute); }
 .panel--navy .contact-list .v, .panel--navy .contact-list .v a { color: var(--white); }
@@ -1093,13 +1098,26 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
   font-weight: 500;
   margin-bottom: 1.1rem;
 }
+/* Grid children must be allowed to shrink, or a long unbreakable string
+   (an email address) widens the whole page on narrow screens. */
+.footer-grid > * { min-width: 0; }
+
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
 .site-footer li { margin-bottom: .6rem; }
-.site-footer a { color: var(--on-navy-mute); text-decoration: none; transition: color .2s var(--ease); }
+.site-footer a {
+  color: var(--on-navy-mute);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color .2s var(--ease);
+}
 .site-footer a:hover { color: var(--gold); }
 .site-footer .brand__name { color: var(--white); }
 .site-footer .brand__tag { color: var(--on-navy-mute); }
 .footer-blurb { margin: 1.1rem 0 0; max-width: 38ch; line-height: 1.6; }
+
+@media (max-width: 560px) {
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+}
 
 .footer-bottom {
   display: flex;
