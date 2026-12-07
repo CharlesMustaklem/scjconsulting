@@ -794,14 +794,25 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
 /* --------------------------------------------------------------------------
    11. Industries
    -------------------------------------------------------------------------- */
+/* Eight industries, capped at four columns so the grid reads as two full
+   rows of four. The breakpoints below all divide 8 evenly (4 / 2 / 1), so
+   no row is ever left with an orphan tile. */
 .industries {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
   background: var(--line);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .industries { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 520px) {
+  .industries { grid-template-columns: minmax(0, 1fr); }
 }
 .industry {
   background: var(--white);
