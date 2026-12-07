@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# PREVIEW MODE — this blocks all search engines.
+#
+# While the site is on a temporary address (github.io, netlify.app), this stops
+# Google indexing the preview and treating it as a duplicate of the real site.
+#
+# AT LAUNCH on scjconsulting.io, replace everything below with:
+#
+#   User-agent: *
+#   Allow: /
+#   Disallow: /privacy.html
+#
+#   Sitemap: https://scjconsulting.io/sitemap.xml
+# ---------------------------------------------------------------------------
+
+User-agent: *
+Disallow: /
