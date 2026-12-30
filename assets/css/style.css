@@ -290,23 +290,19 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
   margin-right: auto;
   flex: none;
 }
-.brand__mark { width: 36px; height: 36px; flex: none; }
-.brand__text { display: flex; flex-direction: column; line-height: 1.05; }
-.brand__name {
-  font-size: 1.06rem;
-  font-weight: 600;
-  letter-spacing: .055em;
-  color: var(--navy);
-  text-transform: uppercase;
+/* The logo is a fixed-ratio image; height drives it and width follows,
+   with the intrinsic width/height attributes reserving space so the
+   header doesn't shift as it loads. */
+.brand__logo {
+  height: 60px;
+  width: auto;
+  display: block;
 }
-.brand__tag {
-  font-family: var(--mono);
-  font-size: .575rem;
-  letter-spacing: .17em;
-  text-transform: uppercase;
-  color: var(--ink-mute);
-  margin-top: 3px;
+@media (max-width: 920px) {
+  .brand__logo { height: 44px; }
 }
+
+.site-footer .brand__logo { height: 66px; }
 
 .nav__links {
   display: flex;
@@ -1122,8 +1118,6 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
   transition: color .2s var(--ease);
 }
 .site-footer a:hover { color: var(--gold); }
-.site-footer .brand__name { color: var(--white); }
-.site-footer .brand__tag { color: var(--on-navy-mute); }
 .footer-blurb { margin: 1.1rem 0 0; max-width: 38ch; line-height: 1.6; }
 
 @media (max-width: 560px) {
