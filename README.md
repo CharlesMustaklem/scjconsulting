@@ -132,11 +132,12 @@ To add a photo to a section, the simplest pattern is an `<img>` inside a `card` 
 ## 5. Content accuracy — read before launch
 
 The site contains only what the PowerPoint and the written brief stated. No credentials,
-awards, certifications or client names were invented. Four points need Issa's
+awards, certifications or client names were invented. These points need Issa's
 confirmation:
 
-1. **Years of experience.** The site says **25+**, matching the PowerPoint. The written
-   brief said approximately 30. Pick one and search for `25+` across the files.
+1. ~~**Years of experience.**~~ **Resolved.** The site says **30 years** throughout,
+   confirmed by Issa. (The PowerPoint had said 25+; the written brief said
+   approximately 30.)
 2. **Company name.** The site uses **SCJ Consulting** throughout. One slide of the
    PowerPoint said "SCJ Consultant."
 3. **Domain.** Built for **scjconsulting.io**. The PowerPoint's last slide said
