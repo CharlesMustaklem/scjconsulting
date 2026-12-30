@@ -8,28 +8,31 @@
    1. Design tokens
    -------------------------------------------------------------------------- */
 :root {
-  /* Brand */
-  --navy:        #14283D;
-  --navy-deep:   #0C1A29;
-  --navy-mid:    #1D3A57;
-  --navy-line:   #2B4863;
+  /* Brand — navy and blue sampled from the SCJ logo artwork */
+  --navy:        #002959;   /* logo lettering */
+  --navy-deep:   #001B3C;
+  --navy-mid:    #0A3E78;
+  --navy-line:   #19497F;
+  --blue:        #0262AD;   /* logo swoosh */
+  --blue-bright: #2B83CC;
+  --silver:      #8A8D93;   /* logo gear */
   --gold:        #D7A95B;
   --gold-bright: #E5BE78;
-  --gold-deep:   #B88C40;
+  --gold-deep:   #8A6520;
   --white:       #FFFFFF;
   --gray:        #F3F5F7;
   --gray-mid:    #E7EBEF;
 
   /* Text */
-  --ink:         #16222F;
-  --ink-soft:    #4A5B6C;
-  --ink-mute:    #6B7C8D;
-  --on-navy:     #E8EDF2;
-  --on-navy-mute:#9FB2C4;
+  --ink:         #10243F;
+  --ink-soft:    #44586E;
+  --ink-mute:    #5C6E80;
+  --on-navy:     #E6EDF5;
+  --on-navy-mute:#9DB4CD;
 
   /* Lines */
-  --line:        #E1E7EC;
-  --line-strong: #CBD5DE;
+  --line:        #DFE6EC;
+  --line-strong: #C7D3DE;
 
   /* Type */
   --sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -158,7 +161,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
   font-weight: 500;
   letter-spacing: .18em;
   text-transform: uppercase;
-  color: var(--gold-deep);
+  color: var(--blue);
   margin: 0 0 1.1rem;
 }
 .eyebrow::before {
