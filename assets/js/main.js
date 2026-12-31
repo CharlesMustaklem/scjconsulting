@@ -100,7 +100,7 @@
     phone:   { label: 'your phone number',test: function (v) { return v.trim() === '' || v.replace(/\D/g, '').length >= 7; },
                msg: 'Please enter a valid phone number, or leave this blank.' },
     message: { label: 'a project description', test: function (v) { return v.trim().length >= 10; },
-               msg: 'Please describe your project or equipment issue (at least 10 characters).' }
+               msg: 'Please describe the scope of your project (at least 10 characters).' }
   };
 
   function fieldError(input) {
