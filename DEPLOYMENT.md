@@ -1,7 +1,7 @@
-# Deployment Guide — scjconsulting.io
+# Deployment Guide — scj-consulting.com
 
 Everything needed to take this folder from your hard drive to a live website at
-`https://scjconsulting.io`.
+`https://scj-consulting.com`.
 
 Work through it in order. Budget about an hour for the first pass; DNS changes then take
 anywhere from a few minutes to a few hours to spread across the internet.
@@ -16,7 +16,7 @@ anywhere from a few minutes to a few hours to spread across the internet.
       `[bracketed notes]` still in it
 - [ ] Decide who receives inquiries (the form currently defaults to
       `issa.mustaklem@me.com`)
-- [ ] Have the login for wherever **scjconsulting.io** was registered
+- [ ] Have the login for wherever **scj-consulting.com** was registered
 - [ ] Confirm the real phone number — the site ships with a placeholder (see checklist below)
 
 ---
@@ -126,19 +126,19 @@ git push -u origin main
 
 Then in the repository: **Settings → Pages → Source: main branch, / (root)**.
 Custom domains on GitHub Pages need a `CNAME` file in the root containing
-`scjconsulting.io`.
+`scj-consulting.com`.
 
 ---
 
-## 3. Connect the domain scjconsulting.io
+## 3. Connect the domain scj-consulting.com
 
-You need two DNS records: one for `scjconsulting.io` and one for
-`www.scjconsulting.io`. Exact values come from your host — the shapes below are what to
+You need two DNS records: one for `scj-consulting.com` and one for
+`www.scj-consulting.com`. Exact values come from your host — the shapes below are what to
 expect.
 
 ### On Netlify
 
-1. In your site: **Domain management** → **Add a domain** → enter `scjconsulting.io`.
+1. In your site: **Domain management** → **Add a domain** → enter `scj-consulting.com`.
 2. Netlify shows you the records to create. Normally:
 
    | Type | Name | Value |
@@ -146,16 +146,16 @@ expect.
    | A | `@` | `75.2.60.5` |
    | CNAME | `www` | `your-site-name.netlify.app` |
 
-3. Log in to your domain registrar (where scjconsulting.io was bought), find **DNS
+3. Log in to your domain registrar (where scj-consulting.com was bought), find **DNS
    settings** / **Manage DNS**, and add those records.
 4. Delete any pre-existing "parking page" A record for `@` first, or the two will fight.
-5. Back in Netlify, set `scjconsulting.io` as the **primary domain** so the `www`
+5. Back in Netlify, set `scj-consulting.com` as the **primary domain** so the `www`
    version redirects to it (or the reverse — just pick one and be consistent, because
    search engines treat them as different sites).
 
 ### On Cloudflare Pages
 
-**Custom domains** → **Set up a domain** → enter `scjconsulting.io`. If the domain's
+**Custom domains** → **Set up a domain** → enter `scj-consulting.com`. If the domain's
 nameservers already point to Cloudflare, the records are created for you.
 
 ### On a traditional host
@@ -166,7 +166,7 @@ Enter those at your registrar under **Nameservers**, replacing what's there.
 ### Checking it worked
 
 DNS changes propagate in anything from five minutes to a few hours. Check progress at
-<https://dnschecker.org> by entering `scjconsulting.io`. Don't start troubleshooting
+<https://dnschecker.org> by entering `scj-consulting.com`. Don't start troubleshooting
 until at least an hour has passed.
 
 ---
@@ -179,9 +179,9 @@ automatically once DNS resolves — usually within minutes. There is nothing to 
 - **Netlify:** Domain management → HTTPS → **Verify DNS configuration**, then
   **Provision certificate**. Turn on **Force HTTPS**.
 - **cPanel hosts:** look for **SSL/TLS Status** or **Let's Encrypt** and run it for both
-  `scjconsulting.io` and `www.scjconsulting.io`. Then enable **Force HTTPS Redirect**.
+  `scj-consulting.com` and `www.scj-consulting.com`. Then enable **Force HTTPS Redirect**.
 
-Confirm by visiting `http://scjconsulting.io` — it should jump to `https://`
+Confirm by visiting `http://scj-consulting.com` — it should jump to `https://`
 automatically, with a padlock in the address bar.
 
 ---
@@ -189,7 +189,7 @@ automatically, with a padlock in the address bar.
 ## 5. Tell search engines about the site
 
 1. **Google Search Console** — <https://search.google.com/search-console>. Add
-   `scjconsulting.io` as a domain property and verify it with a DNS TXT record.
+   `scj-consulting.com` as a domain property and verify it with a DNS TXT record.
 2. Submit the sitemap: under **Sitemaps**, enter `sitemap.xml`.
 3. **Bing Webmaster Tools** — <https://www.bing.com/webmasters> — lets you import
    directly from Search Console.
@@ -208,7 +208,7 @@ vacuum technology consulting, air leak detection, industrial engineering service
 vacuum system applications and technical engineering consulting.
 
 **One thing to fix if you change the domain:** the canonical and Open Graph URLs are
-hard-coded as `https://scjconsulting.io/...` in each page's `<head>`. Search and replace
+hard-coded as `https://scj-consulting.com/...` in each page's `<head>`. Search and replace
 them if the domain differs.
 
 ---

@@ -1,4 +1,4 @@
-# SCJ Consulting — scjconsulting.io
+# SCJ Consulting — scj-consulting.com
 
 A hand-built static website for SCJ Consulting. No frameworks, no build step, no
 dependencies: plain HTML5, CSS3 and JavaScript. Every page is a file you can open in a
@@ -140,7 +140,7 @@ confirmation:
    approximately 30.)
 2. **Company name.** The site uses **SCJ Consulting** throughout. One slide of the
    PowerPoint said "SCJ Consultant."
-3. **Domain.** Built for **scjconsulting.io**. The PowerPoint's last slide said
+3. **Domain.** Built for **scj-consulting.com**. The PowerPoint's last slide said
    `www.scjconsulting.com`.
 4. **Phone number is a placeholder.** The site shows `317-555-4430`. The `555`
    exchange is reserved and does not connect — it is deliberately not a working
@@ -166,5 +166,5 @@ readers, `prefers-reduced-motion` support, and text contrast that meets WCAG AA.
 
 ## 7. Next step
 
-See **DEPLOYMENT.md** for publishing the site, pointing scjconsulting.io at it, turning
+See **DEPLOYMENT.md** for publishing the site, pointing scj-consulting.com at it, turning
 on HTTPS, and connecting the contact form so inquiries reach Issa's inbox.
