@@ -142,6 +142,10 @@ confirmation:
    the About and Experience pages. This is normal in a professional biography, but the
    wording should be one Issa is comfortable standing behind.
 
+**Verified independently:** U.S. Patent 4,982,760, "Three-way valve with radial seal,"
+inventor Issa Mustaklem, assigned to Flotec Inc. of Indianapolis, filed August 30 1989,
+granted January 8 1991.
+
 
 ---
 
