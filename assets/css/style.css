@@ -859,46 +859,6 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
 }
 
 /* --------------------------------------------------------------------------
-   13. Patent / achievement card
-   -------------------------------------------------------------------------- */
-.patent {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: clamp(1.25rem, 3vw, 2.25rem);
-  align-items: start;
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--gold);
-  border-radius: var(--radius-lg);
-  background: var(--white);
-  padding: clamp(1.5rem, 3vw, 2.25rem);
-}
-.patent__seal {
-  width: 62px;
-  height: 62px;
-  flex: none;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  border: 1px solid rgba(215, 169, 91, .45);
-  background: rgba(215, 169, 91, .1);
-  color: var(--gold-deep);
-}
-.patent__seal svg { width: 28px; height: 28px; }
-.patent__meta {
-  font-family: var(--mono);
-  font-size: .72rem;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--ink-mute);
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem 1.2rem;
-  margin-top: .85rem;
-}
-.patent__meta strong { color: var(--navy); font-weight: 600; }
-@media (max-width: 560px) { .patent { grid-template-columns: 1fr; } }
-
-/* --------------------------------------------------------------------------
    14. Timeline (experience)
    -------------------------------------------------------------------------- */
 .timeline { position: relative; margin: 0; padding: 0 0 0 1.9rem; list-style: none; }

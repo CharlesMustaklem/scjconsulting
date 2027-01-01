@@ -13,7 +13,7 @@ scjconsulting/
 ├── index.html            Home — hero, capabilities, service model, value, industries
 ├── about.html            About the founder, areas of focus, partnership principles
 ├── services.html         The seven consulting services, 5-step RCA, support programs
-├── experience.html       Patent, professional background, industries served
+├── experience.html       Professional background and industries served
 ├── contact.html          Inquiry form and direct contact details
 ├── privacy.html          Privacy policy placeholder — must be reviewed before launch
 ├── 404.html              Page-not-found page
@@ -142,9 +142,6 @@ confirmation:
    the About and Experience pages. This is normal in a professional biography, but the
    wording should be one Issa is comfortable standing behind.
 
-**Verified independently:** U.S. Patent 4,982,760, "Three-way valve with radial seal,"
-inventor Issa Mustaklem, assigned to Flotec Inc. of Indianapolis, filed August 30 1989,
-granted January 8 1991. The site links to the patent record on Google Patents.
 
 ---
 
