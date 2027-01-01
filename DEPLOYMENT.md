@@ -17,7 +17,6 @@ anywhere from a few minutes to a few hours to spread across the internet.
 - [ ] Decide who receives inquiries (the form currently defaults to
       `issa.mustaklem@me.com`)
 - [ ] Have the login for wherever **scj-consulting.com** was registered
-- [ ] Confirm the real phone number — the site ships with a placeholder (see checklist below)
 
 ---
 
@@ -215,10 +214,6 @@ them if the domain differs.
 
 ## 6. Launch checklist
 
-- [ ] **Restore the real phone number.** The site currently shows `317-555-4430`.
-      `555` is a reserved placeholder exchange — it does not connect to anything.
-      Search for `555-4430` and `+13175554430` across the project and put the real
-      number back before launch
 - [ ] Contact form endpoint configured and a test inquiry received
 - [ ] `privacy.html` completed, `[DATE]` and bracketed notes removed
 - [ ] Phone and email correct on every page

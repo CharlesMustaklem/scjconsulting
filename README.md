@@ -67,7 +67,7 @@ replace across all of them**:
 
 | What | Where to look |
 |---|---|
-| Phone number | `317-555-4430` and `tel:+13175554430` |
+| Phone number | `(463) 316-2272` and `tel:+14633162272` |
 | Email address | `issa.mustaklem@me.com` (also in `assets/js/main.js`) |
 | Navigation links | the `<header class="site-header">` block |
 | Footer | the `<footer class="site-footer">` block |
@@ -135,17 +135,10 @@ The site contains only what the PowerPoint and the written brief stated. No cred
 awards, certifications or client names were invented. These points need Issa's
 confirmation:
 
-1. ~~**Years of experience.**~~ **Resolved.** The site says **30 years** throughout,
-   confirmed by Issa. (The PowerPoint had said 25+; the written brief said
-   approximately 30.)
-2. **Company name.** The site uses **SCJ Consulting** throughout. One slide of the
-   PowerPoint said "SCJ Consultant."
-3. **Domain.** Built for **scj-consulting.com**. The PowerPoint's last slide said
-   `www.scjconsulting.com`.
-4. **Phone number is a placeholder.** The site shows `317-555-4430`. The `555`
-   exchange is reserved and does not connect — it is deliberately not a working
-   number while the site is in preview. Restore the real one before launch.
-5. **Former employers.** Advanced Test Concepts (ATC) and Pfeiffer Vacuum are named on
+1. ~~**Years of experience.**~~ **Resolved** — 30 years throughout.
+2. ~~**Company name.**~~ **Resolved** — SCJ Consulting.
+3. ~~**Phone number.**~~ **Resolved** — (463) 316-2272.
+4. **Former employers.** Advanced Test Concepts (ATC) and Pfeiffer Vacuum are named on
    the About and Experience pages. This is normal in a professional biography, but the
    wording should be one Issa is comfortable standing behind.
 
