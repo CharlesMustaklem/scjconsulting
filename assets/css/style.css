@@ -1045,6 +1045,10 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
   color: var(--navy);
   overflow-wrap: anywhere;
 }
+/* A phone number must never break across lines — "(463) 316-" on one line
+   and "2272" on the next is unreadable and uncopyable. */
+.contact-list a[href^="tel:"],
+.site-footer a[href^="tel:"] { white-space: nowrap; overflow-wrap: normal; }
 .contact-list .v a { text-decoration: none; border-bottom: 1px solid rgba(215, 169, 91, .55); }
 .panel--navy .contact-list .k { color: var(--on-navy-mute); }
 .panel--navy .contact-list .v, .panel--navy .contact-list .v a { color: var(--white); }
