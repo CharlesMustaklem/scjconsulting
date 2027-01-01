@@ -14,8 +14,6 @@ anywhere from a few minutes to a few hours to spread across the internet.
       company name, domain, former employers)
 - [ ] Review and complete `privacy.html` — it ships as a placeholder with `[DATE]` and
       `[bracketed notes]` still in it
-- [ ] Decide who receives inquiries (the form currently defaults to
-      `issa.mustaklem@me.com`)
 - [ ] Have the login for wherever **scj-consulting.com** was registered
 
 ---
@@ -214,7 +212,8 @@ them if the domain differs.
 
 ## 6. Launch checklist
 
-- [ ] Contact form endpoint configured and a test inquiry received
+- [x] ~~Contact form endpoint configured~~ — Formspree, `https://formspree.io/f/mjyrzqjj`
+- [ ] Send a test inquiry and confirm it arrives (check spam on first send)
 - [ ] `privacy.html` completed, `[DATE]` and bracketed notes removed
 - [ ] Phone and email correct on every page
 - [ ] Every navigation and footer link clicked and working
