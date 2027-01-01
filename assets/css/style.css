@@ -846,7 +846,17 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
   letter-spacing: .15em;
   text-transform: uppercase;
 }
-.portrait img { width: 100%; height: 100%; object-fit: cover; }
+.portrait { margin: 0; }
+.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.portrait-caption {
+  margin: .85rem 0 0;
+  font-family: var(--mono);
+  font-size: .68rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
 
 /* --------------------------------------------------------------------------
    13. Patent / achievement card

@@ -91,10 +91,10 @@ IBM Plex Sans (body) and IBM Plex Mono (small technical labels) load from Google
 via the `<link>` in each page's `<head>`. To use different fonts, change that link and
 the `--sans` / `--mono` variables in the stylesheet.
 
-### Adding a photograph of Issa
+### Replacing the photograph of Issa
 
-`about.html` contains a monogram placeholder with the replacement markup commented
-directly above it. Drop a photo into `assets/images/` and swap the block for:
+`about.html` shows `assets/images/issa-mustaklem.jpg`. To swap it, drop a new file
+in `assets/images/` and update the `src`:
 
 ```html
 <div class="portrait">
@@ -108,9 +108,9 @@ A portrait of roughly 1000 × 1250 px, saved as a JPG under about 300 KB, is ide
 
 ## 4. About the images
 
-**The site ships with no photography on purpose.** The photos in the original PowerPoint
-are stock images of unknown licensing, and using them on a public commercial website
-could create a copyright problem. The hero diagram, the icons, the logo mark and the
+**The only photograph is Issa's portrait on the About page.** The images in the original
+PowerPoint were stock photos of unknown licensing, and using them on a public commercial
+website could create a copyright problem, so they were left out. The hero diagram, the icons, the logo mark and the
 social-sharing image were all drawn for this site as code or vector art, so they are
 yours to use freely.
 
