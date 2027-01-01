@@ -168,7 +168,7 @@
     // No endpoint configured yet — fall back to the visitor's email client
     // so no inquiry is ever silently lost. See DEPLOYMENT.md, "Contact form".
     if (!endpoint || endpoint.indexOf('REPLACE_WITH') !== -1) {
-      var to = form.dataset.fallbackEmail || 'issa.mustaklem@me.com';
+      var to = form.dataset.fallbackEmail || 'info@scj-consulting.com';
       var subject = 'Consultation inquiry — ' + (form.elements.company.value || form.elements.name.value);
       var body =
         'Name: ' + form.elements.name.value + '\n' +
@@ -198,7 +198,7 @@
         setStatus('ok', 'Thank you — your inquiry has been received. We will respond shortly.');
       })
       .catch(function () {
-        setStatus('err', 'Sorry, the message could not be sent. Please email issa.mustaklem@me.com or call (463) 316-2272.');
+        setStatus('err', 'Sorry, the message could not be sent. Please email info@scj-consulting.com or call (463) 316-2272.');
       })
       .then(function () {
         if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = originalLabel; }

@@ -68,7 +68,7 @@ replace across all of them**:
 | What | Where to look |
 |---|---|
 | Phone number | `(463) 316-2272` and `tel:+14633162272` |
-| Email address | `issa.mustaklem@me.com` (also in `assets/js/main.js`) |
+| Email address | `info@scj-consulting.com` (also in `assets/js/main.js`) |
 | Navigation links | the `<header class="site-header">` block |
 | Footer | the `<footer class="site-footer">` block |
 | Page title / description | the `<title>` and `<meta name="description">` tags in `<head>` |
